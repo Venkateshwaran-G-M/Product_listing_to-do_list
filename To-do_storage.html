@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="To-do_storage.css">
+</head>
+<body>
+<div class="page-wrapper">
+    <section class="todo-card">
+        <header class="todo-header">
+            <h1>To-Do List</h1>
+            <p class="subtitle">Stay productive and enjoy the view</p>
+        </header>
+
+        <div class="task-entry">
+            <input type="text" id="taskInput" placeholder="Add a new task...">
+            <button onclick="addTask()">Add Task</button>
+        </div>
+
+        <ul id="taskList" class="task-list"></ul>
+    </section>
+</div>
+
+<script src="To-do_storage.js"></script>
+</body>
+</html>

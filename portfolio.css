@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+section {
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 800px;
+    background-color: #fff;
+    border-radius: 8px;
+}
+
+.social-icons {
+    position: fixed;
+    left: 2rem;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.social-link {
+    color: var(--navy);
+    transition: all 0.3s ease;
+    opacity: 0.7;
+}
+
+.social-link:hover {
+    opacity: 1;
+    color: var(--red);
+    transform: translateX(5px);
+}
+
+.social-link svg {
+    display: block;
+}
+
+.skills ul {
+    list-style-type: none;
+}
+
+.skills li {
+    background: #e0e0e0;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.projects{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.projects a {
+    text-decoration: none;
+    color: inherit;        /* use card text color */
+    display: block;        /* make entire card clickable area span grid cell */
+}
+
+/* grid layout to certifications section */
+.cert {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* hover state for links/cards */
+.projects a:hover .project-card {
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    transform: translateY(-4px);
+}
+
+.project-card {
+    background: #f9f9f9;
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    transition: all 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.project-card:hover,
+.project-card:focus {
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    transform: translateY(-4px);
+}
+
+.project-card:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.contact .contact-link {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 0px;
+    text-decoration: none;   /* remove underline on the link itself */
+    color: inherit;          /* inherit page text colour */
+}
+
+/* hover/focus style for contact links */
+.contact .contact-link:hover,
+.contact .contact-link:focus {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
+
+.tag {
+    background: var(--red);
+    color: black;
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #222;
+    color: white;
+    margin-top: 30px;
+}

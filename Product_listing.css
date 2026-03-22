@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 50%, #fbc2eb 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #272d3e;
+}
+
+.page-container {
+    width: min(95%, 960px);
+    margin: 24px;
+}
+
+.product-card {
+    background: linear-gradient(145deg, rgba(255,255,255,0.95), rgba(248, 235, 255, 0.9));
+    border-radius: 20px;
+    border: 1px solid rgba(220, 200, 255, 0.9);
+    padding: 24px;
+    box-shadow: 0 14px 32px rgba(58, 59, 90, 0.2);
+}
+
+.product-header h1 {
+    margin: 0;
+    font-size: 2rem;
+    color: #6a2c70;
+}
+
+.product-tagline {
+    margin: 6px 0 18px;
+    color: #5a4b7a;
+    letter-spacing: 0.03em;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 16px;
+}
+
+.control-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 192px;
+}
+
+label {
+    font-weight: 700;
+    color: #4d3062;
+}
+
+select {
+    padding: 10px 12px;
+    border: 1px solid #b9a8cf;
+    border-radius: 10px;
+    background: #fff;
+    color: #373d60;
+    transition: box-shadow 0.2s ease;
+}
+
+select:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgba(124, 80, 179, 0.35);
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+}
+
+.product-card-item {
+    background: linear-gradient(145deg, #ffffff, #f6ecff);
+    border-radius: 14px;
+    padding: 14px;
+    border: 1px solid rgba(164, 134, 207, 0.7);
+    box-shadow: 0 6px 12px rgba(90, 80, 130, 0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(68, 56, 104, 0.25);
+}
+
+.product-title {
+    font-size: 1.1rem;
+    margin: 0 0 6px;
+    color: #4d396a;
+}
+
+.product-price {
+    font-weight: 700;
+    color: #b63e96;
+    margin: 0 0 8px;
+}
+
+.product-category {
+    font-size: 0.84rem;
+    color: #764f9b;
+    background: rgba(218, 176, 249, 0.23);
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 8px;
+    border-radius: 999px;
+}
+
+@media (max-width: 640px) {
+    .product-card {
+        padding: 16px;
+    }
+
+    .controls {
+        flex-direction: column;
+    }
+}
